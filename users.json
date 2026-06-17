@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Admin",
+    "email": "admin@gmail.com",
+    "password": "$2b$10$i7VQOWxqXb/.iPoUTPgJ/OMxPDMqTW/v6BcJFtUaHv6C0N53w5m/a",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "name": "User One",
+    "email": "user1@gmail.com",
+    "password": "$2b$10$K1A44TO59NU6BSflyhTW/.ldwFIVN9PJcXRtCMSA9cK.veNq7U0Hq",
+    "role": "user"
+  }
+]
